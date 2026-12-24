@@ -111,7 +111,7 @@ h1 .dot{color:var(--accent)}
   aspect-ratio:1;border-radius:50%;background:var(--accent);
 }
 .cut-tag{
-  position:absolute;top:8px;left:0;z-index:2;
+  position:absolute;bottom:10px;left:0;z-index:2;
   background:var(--surface);border:1px solid var(--line);
   padding:3px 8px;border-radius:99px;font-size:.63rem;color:var(--ink-2);
 }
