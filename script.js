@@ -28,9 +28,19 @@ document.querySelectorAll('.count').forEach((el) => {
   requestAnimationFrame(tick);
 });
 
-// Project category filter tabs
+// Project category filter tabs + symmetrical odd-card full-span layout
 const filterBtns = [...document.querySelectorAll('.filters .chip')];
 const projectCards = [...document.querySelectorAll('.p-card')];
+
+function syncProjectGridLayout() {
+  projectCards.forEach((c) => c.classList.remove('span-full'));
+  const visible = projectCards.filter((c) => !c.hidden);
+  if (visible.length % 2 === 1) {
+    visible[visible.length - 1].classList.add('span-full');
+  }
+}
+syncProjectGridLayout();
+
 filterBtns.forEach((btn) => {
   btn.addEventListener('click', () => {
     const f = btn.dataset.filter;
@@ -45,15 +55,8 @@ filterBtns.forEach((btn) => {
       card.hidden = !show;
       if (show) card.classList.add('in');
     });
+    syncProjectGridLayout();
   });
-});
-
-// Hover video preview on project card (desktop pointer)
-document.querySelectorAll('.p-card').forEach((card) => {
-  const vid = card.querySelector('.card-preview-vid');
-  if (!vid || reducedMotion) return;
-  card.addEventListener('mouseenter', () => vid.play().catch(() => {}));
-  card.addEventListener('mouseleave', () => { vid.pause(); });
 });
 
 // Lightbox helper

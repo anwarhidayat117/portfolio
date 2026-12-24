@@ -17,6 +17,8 @@
   <link rel="preload" as="image" href="assets/img/chair-hardware.jpg">
   <link rel="preload" as="image" href="assets/img/fire-cad-chassis.webp">
   <link rel="preload" as="image" href="assets/img/fire-cad-body.webp">
+  <link rel="preload" as="image" href="assets/img/fire-poster.jpg">
+  <link rel="preload" as="image" href="assets/img/farming-circuit.webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -79,10 +81,10 @@
           </div>
         </div>
         <div class="filters" role="tablist" aria-label="Filter kategori proyek">
-          <button type="button" class="chip active" id="filter-all" data-filter="all" role="tab" aria-selected="true">Semua (4)</button>
+          <button type="button" class="chip active" id="filter-all" data-filter="all" role="tab" aria-selected="true">Semua (5)</button>
           <button type="button" class="chip" id="filter-cad" data-filter="cad" role="tab" aria-selected="false">3D CAD &amp; Hardware</button>
           <button type="button" class="chip" id="filter-iot" data-filter="iot" role="tab" aria-selected="false">IoT &amp; Otomasi</button>
-          <button type="button" class="chip" id="filter-ml" data-filter="ml" role="tab" aria-selected="false">Embedded ML</button>
+          <button type="button" class="chip" id="filter-ml" data-filter="ml" role="tab" aria-selected="false">AI &amp; Embedded ML</button>
         </div>
       </div>
 
@@ -219,12 +221,10 @@
         <!-- P-03: Fire-Fighting Robot -->
         <article class="p-card reveal" data-cat="cad" data-group="proyek">
           <button type="button" class="card-trigger" id="open-p03" aria-haspopup="dialog">
-            <div class="p-media has-video">
-              <video class="card-preview-vid" muted loop playsinline preload="metadata" poster="assets/img/fire-poster.jpg">
-                <source src="assets/fire-fighting.mp4" type="video/mp4">
-              </video>
+            <div class="p-media cad-bg">
+              <img src="assets/img/fire-cad-chassis.webp" class="cad-thumb" width="432" height="304" alt="Desain 3D CAD sasis robot pemadam api otonom di Autodesk Fusion 360">
               <span class="mono badge-top">P—03 · 3D CAD &amp; Robotika</span>
-              <span class="mono badge-metric play-chip">▶ Video + 3D CAD</span>
+              <span class="mono badge-metric play-chip">3D CAD · ▶ Video di Dalam</span>
             </div>
             <div class="p-card-body">
               <p class="mono p-meta">3D CAD &amp; produk fisik · Proyek akademik · Nov 2026</p>
@@ -232,7 +232,7 @@
               <p class="p-summary">Robot fisik dengan sasis 3D parametrik Fusion 360, navigasi garis otonom, deteksi api KY-026, dan kipas pemadam berbasis ESP32.</p>
               <div class="p-card-foot">
                 <ul class="tags compact"><li>Fusion 360</li><li>ESP32</li><li>C++</li><li>KY-026</li><li>L298N</li></ul>
-                <span class="mono cta-pill">CAD &amp; Video ↗</span>
+                <span class="mono cta-pill">Buka &amp; Video ↗</span>
               </div>
             </div>
           </button>
@@ -245,7 +245,7 @@
             </div>
             <div class="d-grid single">
               <figure class="p-fig video" aria-label="Video uji coba robot">
-                <video class="modal-video" controls autoplay muted loop playsinline preload="metadata" poster="assets/img/fire-poster.jpg" aria-label="Uji coba robot line follower pemadam api mengikuti lintasan">
+                <video class="modal-video" controls autoplay muted loop playsinline preload="none" poster="assets/img/fire-poster.jpg" aria-label="Uji coba robot line follower pemadam api mengikuti lintasan">
                   <source src="assets/fire-fighting.mp4" type="video/mp4">
                 </video>
                 <figcaption class="mono">Uji coba: robot menavigasi lintasan garis hitam secara otonom</figcaption>
@@ -347,6 +347,100 @@
                   <img src="assets/img/conveyor-dashboard.webp" width="1600" height="798" loading="lazy" alt="HTML dashboard Conveyor Sortir IoT terhubung real-time ke Firebase">
                 </button>
                 <figcaption class="mono">HTML dashboard real-time Firebase: status FSM, kontrol &amp; event log</figcaption>
+              </figure>
+            </div>
+          </template>
+        </article>
+
+        <!-- P-05: Chili Smart Farming & Embedded Fuzzy Logic -->
+        <article class="p-card reveal span-full" data-cat="cad ml" data-group="proyek">
+          <button type="button" class="card-trigger" id="open-p05" aria-haspopup="dialog">
+            <div class="p-media">
+              <img src="assets/img/farming-product.webp" width="1400" height="788" alt="Unit fisik alat smart farming pemantau tanaman cabai dengan LCD I2C 16x2 bersama tim" loading="lazy" style="object-position:center 42%">
+              <span class="mono badge-top">P—05 · Embedded AI &amp; Multi-Sensor</span>
+              <span class="mono badge-metric">12-Rule Fuzzy Logic</span>
+            </div>
+            <div class="p-card-body">
+              <p class="mono p-meta">Produk fisik · UAS Sensor &amp; Sistem Tertanam UPI · 2026</p>
+              <h3>Real-Time Chili Growth &amp; Microclimate Monitor</h3>
+              <p class="p-summary">Alat smart farming pemantau iklim mikro tanaman cabai (DHT11, TSL2561 16-bit, sensor tanah kapasitif) berbasis Arduino Uno dengan klasifikasi Fuzzy Logic on-device, peringatan dini lokal, dan akuisisi data serial Python.</p>
+              <div class="p-card-foot">
+                <ul class="tags compact"><li>Arduino Uno</li><li>C++</li><li>Fuzzy Logic</li><li>TSL2561 · DHT11</li><li>PySerial &amp; Pandas</li></ul>
+                <span class="mono cta-pill">Detail ↗</span>
+              </div>
+            </div>
+          </button>
+
+          <template class="detail-tpl">
+            <div class="d-header">
+              <span class="mono d-kicker">P—05 · Produk Fisik Smart Farming &amp; Embedded AI · 2026</span>
+              <h3>Monitoring Real-Time Pertumbuhan Tanaman Cabai Berbasis Sensor &amp; Mikrokontroler</h3>
+              <p class="mono d-sub">UAS Sensor dan Sistem Tertanam — Mekatronika &amp; AI UPI Purwakarta</p>
+            </div>
+            <div class="d-highlight">
+              <div><span class="mono">Inferensi On-Device</span><strong>Fuzzy Logic 12-Rule</strong></div>
+              <div><span class="mono">Dataset Lapangan</span><strong>150 Sampel · 19 Jam</strong></div>
+              <div><span class="mono">Pipeline Akuisisi</span><strong>C++ → PySerial → Colab</strong></div>
+            </div>
+            <div class="d-grid">
+              <div class="d-main">
+                <ul class="d-list">
+                  <li><b>Arsitektur Multi-Sensor &amp; Peringatan Dini Lokal:</b> Mengintegrasikan <b>Arduino Uno R3 (ATmega328P)</b> dengan sensor suhu <b>DHT11</b> (1-Wire D7, pembacaan <i>non-blocking</i> <code>millis()</code> tiap 500 ms), sensor cahaya digital 16-bit <b>TSL2561</b> (I2C <code>0x39</code>, <i>auto-range</i> 13 ms), dan <b>sensor tanah kapasitif</b> (ADC <code>A0</code> terpetakan <code>300–1023</code> → <code>100–0%</code>), dilengkapi <b>LCD I2C 16×2</b> (<code>0x27</code>, 3 ikon <i>custom bitmap</i>), 3 LED indikator anomali (D3 cahaya, D4 suhu, D5 tanah), serta <i>active buzzer</i> (D6).</li>
+                  <li><b>Embedded Fuzzy Logic (AI Non-ML di C++):</b> Mengimplementasikan fungsi keanggotaan linear/segitiga pada suhu (puncak 26°C), cahaya (puncak 15.000 lux), dan kelembaban tanah (puncak 65%), mengevaluasi <b>12 aturan <code>min</code>/<code>max</code></b>, serta defuzzifikasi rata-rata terbobot (skor <code>0–100</code>) untuk mengklasifikasikan kondisi <i>Capsicum annuum L.</i> menjadi <b>OPTIMAL (&gt;75)</b>, <b>SEDANG (45–75)</b>, atau <b>TERHAMBAT (&lt;45)</b>.</li>
+                  <li><b>Data Logger Serial &amp; Analisis Statistik:</b> Membangun logger Python (<code>pyserial</code> 9600 bps, validasi CSV 5 koma + <code>flush()</code>) untuk merekam <b>150 sampel</b> selama 3 hari observasi lintas cuaca (127 sampel riil + 23 skenario batas), lalu menganalisis <i>Mean</i>, <i>Range</i>, <i>Std Dev</i>, dan 6 visualisasi memakai <b>Pandas, Matplotlib, &amp; Seaborn</b> di Google Colab.</li>
+                </ul>
+                <ul class="tags"><li>Arduino Uno (ATmega328P)</li><li>C++</li><li>Fuzzy Logic</li><li>DHT11 (1-Wire)</li><li>TSL2561 (I2C Lux)</li><li>Capacitive Soil Sensor</li><li>LCD 16x2 I2C</li><li>Python (PySerial)</li><li>Pandas</li><li>Matplotlib &amp; Seaborn</li></ul>
+              </div>
+              <figure class="p-fig" aria-label="Diagram alur sistem Fuzzy Logic Smart Farming">
+                <svg viewBox="0 0 360 192" role="img" aria-label="3 sensor ke Arduino Uno Fuzzy Logic 12-Rule lalu ke LCD/LED/Buzzer dan PySerial CSV Colab">
+                  <defs><marker id="arf" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8z" fill="currentColor"/></marker></defs>
+                  <g fill="none" stroke="currentColor" stroke-width="1.4">
+                    <rect x="6" y="14" width="90" height="36" rx="4"/>
+                    <rect x="6" y="64" width="90" height="36" rx="4"/>
+                    <rect x="6" y="114" width="90" height="36" rx="4"/>
+                    <rect x="126" y="34" width="106" height="96" rx="5" fill="#faf7f1"/>
+                    <rect x="260" y="22" width="94" height="50" rx="4"/>
+                    <rect x="260" y="92" width="94" height="50" rx="4" stroke-dasharray="4 3"/>
+                    <path d="M96 32h30" marker-end="url(#arf)"/>
+                    <path d="M96 82h30" marker-end="url(#arf)"/>
+                    <path d="M96 132h14V110h16" marker-end="url(#arf)"/>
+                    <path d="M232 62h28" marker-end="url(#arf)"/>
+                    <path d="M232 104h28" marker-end="url(#arf)"/>
+                  </g>
+                  <g font-family="JetBrains Mono, monospace" font-size="8.2" fill="currentColor">
+                    <text x="13" y="30">DHT11 · D7</text><text x="13" y="42" opacity=".65">Suhu (°C)</text>
+                    <text x="13" y="80">TSL2561 · I2C</text><text x="13" y="92" opacity=".65">Cahaya (Lux)</text>
+                    <text x="13" y="130">Kap. Tanah · A0</text><text x="13" y="142" opacity=".65">ADC → 0–100%</text>
+                    <text x="136" y="54" font-weight="600">ATmega328P</text>
+                    <text x="136" y="69" fill="#ff5a1f">Fuzzy 12-Rule</text>
+                    <text x="136" y="84" opacity=".75">Skor 0 – 100:</text>
+                    <text x="136" y="98" opacity=".85">&gt;75 OPTIMAL</text>
+                    <text x="136" y="110" opacity=".75">45–75 SEDANG</text>
+                    <text x="136" y="122" fill="#ff5a1f">&lt;45 TERHAMBAT</text>
+                    <text x="267" y="41">LCD 16×2 I2C</text>
+                    <text x="267" y="54" opacity=".7">3 LED + Buzzer</text>
+                    <text x="267" y="65" opacity=".55">peringatan lokal</text>
+                    <text x="267" y="111">UART CSV 9600</text>
+                    <text x="267" y="124" opacity=".7">PySerial → Colab</text>
+                    <text x="267" y="135" fill="#ff5a1f">150 sampel · 19j</text>
+                    <text x="6" y="175" font-size="7.6" opacity=".65">Lingkup: monitoring &amp; alarm lokal (non-IoT, tanpa aktuator)</text>
+                  </g>
+                </svg>
+                <figcaption class="mono">Arsitektur 3 sensor → Fuzzy Logic on-device → alarm lokal &amp; pipeline CSV Python</figcaption>
+              </figure>
+            </div>
+            <div class="d-gallery pair-farming">
+              <figure>
+                <button type="button" class="zoom" data-full="assets/img/farming-circuit.webp" aria-label="Perbesar foto rangkaian uji Arduino Uno R3, TSL2561, sensor tanah, 3 LED, dan LCD 16x2">
+                  <img src="assets/img/farming-circuit.webp" width="899" height="1240" alt="Rangkaian uji Arduino Uno R3 dengan LCD 16x2 I2C menampilkan ikon kustom dan status TERHAMBAT, sensor TSL2561, sensor tanah, dan LED indikator">
+                </button>
+                <figcaption class="mono">Rangkaian uji: Arduino Uno R3, TSL2561, sensor tanah, LED &amp; LCD 16×2 (ikon kustom)</figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="zoom" data-full="assets/img/farming-product.webp" aria-label="Perbesar foto unit fisik alat smart farming dalam enclosure hijau bersama tanaman cabai dan tim">
+                  <img src="assets/img/farming-product.webp" width="1400" height="788" alt="Unit fisik alat smart farming dalam enclosure hijau ber-LCD bersama tanaman cabai dan tim proyek">
+                </button>
+                <figcaption class="mono">Unit fisik alat dalam enclosure ber-LCD bersama tanaman cabai &amp; tim proyek</figcaption>
               </figure>
             </div>
           </template>
@@ -514,14 +608,14 @@
         <div class="skill-card reveal">
           <span class="mono skill-no">K—02</span>
           <h3>Embedded, IoT &amp; Automation</h3>
-          <ul class="tags"><li>C++</li><li>ESP32</li><li>Finite State Machine</li><li>I2C · PWM · ADC</li><li>HTTPS / REST API · NTP</li><li>Firebase RTDB</li><li>Wokwi</li><li>Soldering</li></ul>
+          <ul class="tags"><li>C++</li><li>ESP32</li><li>Arduino Uno (ATmega328P)</li><li>Finite State Machine</li><li>Fuzzy Logic</li><li>I2C · 1-Wire · PWM · ADC</li><li>HTTPS / REST API · NTP</li><li>Firebase RTDB</li><li>Wokwi</li><li>Soldering</li></ul>
           <p class="mono sub">Sensor &amp; aktuator</p>
-          <ul class="tags"><li>PT100</li><li>Load Cell</li><li>KY-026</li><li>HC-SR04</li><li>Line Sensor</li><li>L298N</li><li>Servo</li><li>OLED SSD1306</li></ul>
+          <ul class="tags"><li>PT100</li><li>Load Cell</li><li>TSL2561 (Lux)</li><li>DHT11</li><li>Capacitive Soil</li><li>KY-026</li><li>HC-SR04</li><li>Line Sensor</li><li>L298N · Servo</li><li>OLED &amp; LCD 16×2 I2C</li></ul>
         </div>
         <div class="skill-card reveal">
           <span class="mono skill-no">K—03</span>
           <h3>Programming &amp; Tools</h3>
-          <ul class="tags"><li>Python</li><li>Scikit-Learn</li><li>Pandas</li><li>NumPy</li><li>HTML / Web Dashboard</li><li>ArduinoJson</li><li>Git / GitHub</li><li>Google Colab</li></ul>
+          <ul class="tags"><li>Python</li><li>Scikit-Learn</li><li>Pandas &amp; NumPy</li><li>Matplotlib &amp; Seaborn</li><li>PySerial</li><li>HTML / Web Dashboard</li><li>ArduinoJson</li><li>Git / GitHub</li><li>Google Colab</li></ul>
         </div>
       </div>
     </section>
