@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anwar Hidayat — Mechatronics, Robotics & Embedded Systems</title>
+  <meta name="description" content="Portofolio Anwar Hidayat, mahasiswa Mekatronika dan Kecerdasan Buatan UPI. Desain 3D parametrik (Fusion 360), sistem tertanam ESP32, IoT, dan robotika.">
+  <meta property="og:title" content="Anwar Hidayat — Mechatronics, Robotics & Embedded Systems">
+  <meta property="og:description" content="Desain mekanik 3D, ESP32 & C++, IoT, dan robotika. Terbuka untuk magang penuh waktu.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f1ece2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314130f'/%3E%3Cpath d='M9 23 16 8l7 15M11.5 18h9' fill='none' stroke='%23ff5a1f' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/></filter>
+  </svg>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <a href="#top" class="brand" aria-label="Anwar Hidayat">AH<span>.</span></a>
+    <nav aria-label="Navigasi utama">
+      <a href="#proyek">Proyek</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#kontak" class="nav-cta">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero wrap">
+      <p class="mono kicker reveal">Purwakarta, Jawa Barat &nbsp;/&nbsp; Mahasiswa S1 UPI</p>
+      <div class="hero-top">
+        <h1 class="reveal">
+          Anwar<br>Hidayat<span class="dot">.</span>
+        </h1>
+        <figure class="portrait reveal">
+          <div class="cut"><img src="assets/img/anwar-cutout.webp" width="680" height="1009" alt="Foto Anwar Hidayat mengenakan almamater UPI" fetchpriority="high"></div>
+          <figcaption class="mono">Anwar Hidayat · UPI Purwakarta</figcaption>
+        </figure>
+      </div>
+      <div class="hero-grid">
+        <p class="lead reveal">
+          Saya merancang <em>bagian mekanik</em> di Fusion 360 lalu menghidupkannya dengan <em>ESP32 dan C++</em> — dari robot pemadam api otonom, kursi pintar berbasis machine learning, sampai sistem pemantau suhu minyak &gt;250°C untuk dapur komersial.
+        </p>
+        <div class="hero-side reveal">
+          <div class="status"><i></i> Siap magang penuh waktu — otomasi, robotika, embedded</div>
+          <div class="actions">
+            <a class="btn primary" href="assets/CV_Anwar_Hidayat.docx" download>Unduh CV</a>
+            <a class="btn" href="#proyek">Lihat proyek ↓</a>
+          </div>
+        </div>
+      </div>
+
+      <dl class="facts reveal">
+        <div><dt>Program studi</dt><dd>Mekatronika &amp; Kecerdasan Buatan</dd></div>
+        <div><dt>Kampus</dt><dd>UPI Purwakarta · 2024 – kini</dd></div>
+        <div><dt>IPK</dt><dd>3,30 / 4,00</dd></div>
+        <div><dt>Akurasi model postur</dt><dd><span class="count" data-to="83.19" data-dec="2">83,19</span>%</dd></div>
+      </dl>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="wrap section" id="proyek">
+      <div class="section-head reveal">
+        <span class="mono idx">01</span>
+        <h2>Proyek teknis &amp; kolaborasi industri</h2>
+      </div>
+
+      <!-- Crisbar -->
+      <article class="project reveal">
+        <header class="p-head">
+          <span class="mono p-no">P—01</span>
+          <div>
+            <h3>Real-Time Cooking Oil Temperature Monitoring System</h3>
+            <p class="meta mono">R&amp;D Crisbar (Bandung) · 2026 – sekarang · Kolaborasi industri</p>
+          </div>
+        </header>
+        <div class="p-body">
+          <div class="p-text">
+            <ul>
+              <li>Mengembangkan sistem pemantauan suhu minyak goreng real-time berbasis <b>ESP32</b> dan sensor <b>PT100</b> untuk dapur komersial bersuhu tinggi (&gt;250°C), dengan fokus stabilitas pembacaan termal dan ketahanan perangkat keras.</li>
+              <li>Merancang dudukan sensor PT100 dan enclosure pelindung elektronik secara parametrik di Fusion 360 untuk meminimalkan paparan panas berlebih pada komponen kontroler.</li>
+            </ul>
+            <ul class="tags"><li>C++</li><li>ESP32</li><li>PT100</li><li>Embedded Systems</li><li>Fusion 360</li></ul>
+          </div>
+          <figure class="p-fig" aria-label="Diagram sistem pemantauan suhu">
+            <svg viewBox="0 0 360 150" role="img" aria-label="PT100 ke ESP32 dalam enclosure pelindung panas">
+              <defs><marker id="ar2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8z" fill="currentColor"/></marker></defs>
+              <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="6" y="40" width="82" height="70" rx="3"/>
+                <rect x="140" y="30" width="110" height="90" rx="3" stroke-dasharray="5 4"/>
+                <rect x="156" y="52" width="78" height="46" rx="3"/>
+                <path d="M88 75h68" marker-end="url(#ar2)"/><path d="M234 75h40" marker-end="url(#ar2)"/>
+                <path d="M274 55h60v40h-60z"/>
+              </g>
+              <g font-family="JetBrains Mono, monospace" font-size="9" fill="currentColor">
+                <text x="16" y="70">PT100</text><text x="16" y="84" fill="#ff5a1f">&gt;250°C</text>
+                <text x="166" y="72">ESP32</text><text x="166" y="86" opacity=".6">C++</text>
+                <text x="140" y="141" opacity=".7">enclosure · Fusion 360</text>
+                <text x="282" y="79">Output</text>
+              </g>
+              <path d="M15 98q8-8 16 0t16 0t16 0" fill="none" stroke="#ff5a1f" stroke-width="1.5"/>
+            </svg>
+            <figcaption class="mono">Sensor → pengolah → keluaran, dengan enclosure pelindung panas</figcaption>
+          </figure>
+        </div>
+      <div class="gallery one reveal"><figure><button type="button" class="zoom" data-full="assets/img/crisbar.jpg" aria-label="Perbesar foto: Prototipe elektronik Crisbar: ESP32, dua transmitter PT100, LCD I2C, dan enclosure"><img src="assets/img/crisbar.jpg" loading="lazy" alt="Prototipe elektronik Crisbar: ESP32, dua transmitter PT100, LCD I2C, dan enclosure"></button><figcaption class="mono">Prototipe: ESP32 + transmitter PT100 + LCD + enclosure</figcaption></figure></div>
+      </article>
+
+      <!-- Smart chair -->
+      <article class="project reveal">
+        <header class="p-head">
+          <span class="mono p-no">P—02</span>
+          <div>
+            <h3>Posture-Sensing Smart Chair</h3>
+            <p class="meta mono">Produk fisik IoT &amp; Embedded ML · Proyek akademik · Des 2026</p>
+          </div>
+        </header>
+        <div class="p-body">
+          <div class="p-text">
+            <ul>
+              <li>Merakit produk fisik kursi pintar lengkap dengan rangkaian sensor <b>load cell 10 kg</b> (teruji hingga beban 50 kg) dan ESP32 melalui penyolderan, serta sinkronisasi data beban real-time ke <b>Firebase</b>.</li>
+              <li>Mengevaluasi model Logistic Regression, k-NN, dan SVM di Python/Colab untuk klasifikasi postur.</li>
+            </ul>
+            <ul class="tags"><li>ESP32</li><li>Load Cell</li><li>Firebase RTDB</li><li>Python</li><li>Scikit-Learn</li></ul>
+          </div>
+          <figure class="p-fig bars" aria-label="Peningkatan akurasi klasifikasi postur">
+            <div class="bar-row">
+              <span class="mono">Pinggul</span>
+              <div class="bar"><i class="base" style="--w:25%"></i><i class="gain" style="--w:83.19%"></i></div>
+              <span class="mono val">25,00 → <b>83,19%</b></span>
+            </div>
+            <div class="bar-row">
+              <span class="mono">Punggung</span>
+              <div class="bar"><i class="base" style="--w:41.67%"></i><i class="gain" style="--w:65.8%"></i></div>
+              <span class="mono val">41,67 → <b>65,80%</b></span>
+            </div>
+            <figcaption class="mono">Akurasi klasifikasi: baseline → model akhir</figcaption>
+          </figure>
+        </div>
+      <div class="gallery chair reveal"><figure><button type="button" class="zoom" data-full="assets/img/chair-hardware.jpg" aria-label="Perbesar foto: Rangkaian kursi pintar: load cell, power supply, dan ESP32 di bawah dudukan"><img src="assets/img/chair-hardware.jpg" loading="lazy" alt="Rangkaian kursi pintar: load cell, power supply, dan ESP32 di bawah dudukan"></button><figcaption class="mono">Load cell, power supply &amp; kontroler</figcaption></figure><figure><button type="button" class="zoom" data-full="assets/img/chair-team.jpg" aria-label="Perbesar foto: Tim proyek Smart Chair bersama prototipe"><img src="assets/img/chair-team.jpg" loading="lazy" alt="Tim proyek Smart Chair bersama prototipe"></button><figcaption class="mono">Tim &amp; prototipe</figcaption></figure></div>
+      </article>
+
+      <!-- Robot -->
+      <article class="project reveal">
+        <header class="p-head">
+          <span class="mono p-no">P—03</span>
+          <div>
+            <h3>Autonomous Fire-Fighting Line Follower Robot</h3>
+            <p class="meta mono">3D CAD &amp; produk fisik · Proyek akademik · Nov 2026</p>
+          </div>
+        </header>
+        <div class="p-body">
+          <div class="p-text">
+            <ul>
+              <li>Merancang sasis 3D parametrik dan tata letak internal di Fusion 360, lalu merakit unit robot fisik lengkap dengan ESP32, modul step-down, 3 baterai Li-ion, dan kipas pemadam api.</li>
+              <li>Mengintegrasikan kendali ESP32 berbasis C++ dengan sensor api KY-026, array sensor garis, dan motor driver L298N hingga robot mampu menavigasi lintasan, mendeteksi titik api, dan memadamkannya secara otonom.</li>
+            </ul>
+            <ul class="tags"><li>Fusion 360</li><li>ESP32</li><li>C++</li><li>KY-026</li><li>Line Sensor</li><li>L298N</li><li>3S Li-ion</li></ul>
+          </div>
+          <figure class="p-fig video" aria-label="Video uji coba robot">
+            <video id="fire-video" controls muted loop playsinline preload="metadata" poster="assets/img/fire-poster.jpg" aria-label="Uji coba robot line follower pemadam api mengikuti lintasan">
+              <source src="assets/fire-fighting.mp4" type="video/mp4">
+            </video>
+            <figcaption class="mono">Uji coba: robot menavigasi lintasan garis hitam secara otonom</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Conveyor -->
+      <article class="project reveal">
+        <header class="p-head">
+          <span class="mono p-no">P—04</span>
+          <div>
+            <h3>IoT Mini Conveyor Sorting &amp; Monitoring System</h3>
+            <p class="meta mono">Simulasi Wokwi · Proyek tim · Okt 2026</p>
+          </div>
+        </header>
+        <div class="p-body">
+          <div class="p-text">
+            <ul>
+              <li>Mengimplementasikan <b>Finite State Machine 6-state non-blocking</b> pada ESP32 dengan interlock E-Stop, mode AUTO/MANUAL, sortir servo PWM (45°/135°), sensor HC-SR04, dan OLED I2C.</li>
+              <li>Merancang skema Firebase RTDB (<code>/monitoring</code>, <code>/control</code>, <code>/event_log</code>) dan komunikasi dua arah ke HTML dashboard berbasis REST API (ArduinoJson, TLS keep-alive, NTP) untuk pemantauan produksi dan kendali jarak jauh.</li>
+            </ul>
+            <ul class="tags"><li>C++</li><li>FSM</li><li>Firebase RTDB</li><li>REST API</li><li>HTML Dashboard</li><li>OLED SSD1306</li><li>HC-SR04</li><li>Servo</li></ul>
+          </div>
+          <figure class="p-fig fsm" aria-label="Diagram state machine">
+            <svg viewBox="0 0 360 170" role="img" aria-label="FSM: IDLE, DETECT, SORT, COUNT, MACET, EMERGENCY_STOP">
+              <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8z" fill="currentColor"/></marker></defs>
+              <g fill="none" stroke="currentColor" stroke-width="1.4" marker-end="url(#ar)">
+                <path d="M72 50h46"/><path d="M178 50h46"/>
+                <path d="M254 64v34"/>
+                <path d="M148 64v34"/>
+                <path d="M254 126v24H27V64"/>
+                <path d="M118 112H55V64" stroke-dasharray="4 3"/>
+              </g>
+              <g fill="none" stroke="#ff5a1f" stroke-width="1.2" stroke-dasharray="4 3">
+                <path d="M41 20H326V98" marker-end="url(#ar)" style="color:#ff5a1f"/>
+                <path d="M148 20v14M254 20v14M41 20v14" marker-end="url(#ar)" style="color:#ff5a1f"/>
+              </g>
+              <text x="52" y="14" font-family="JetBrains Mono, monospace" font-size="8" fill="#ff5a1f">dari semua state</text>
+              <g font-family="JetBrains Mono, monospace" font-size="9" text-anchor="middle">
+                <g class="st" data-s="0"><rect x="10" y="36" width="62" height="28" rx="14"/><text x="41" y="53">IDLE</text></g>
+                <g class="st" data-s="1"><rect x="118" y="36" width="60" height="28" rx="14"/><text x="148" y="53">DETECT</text></g>
+                <g class="st" data-s="2"><rect x="224" y="36" width="60" height="28" rx="14"/><text x="254" y="53">SORT</text></g>
+                <g class="st" data-s="3"><rect x="224" y="98" width="60" height="28" rx="14"/><text x="254" y="115">COUNT</text></g>
+                <g class="st warn" data-s="4"><rect x="118" y="98" width="60" height="28" rx="14"/><text x="148" y="115">MACET</text><text x="148" y="138" opacity=".6">&gt; 7 detik</text></g>
+                <g class="st estop" data-s="5"><rect x="298" y="98" width="56" height="28" rx="6"/><text x="326" y="115">E-STOP</text></g>
+              </g>
+            </svg>
+            <figcaption class="mono">6 state non-blocking · E-Stop sebagai interlock</figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="wrap section" id="pengalaman">
+      <div class="section-head reveal">
+        <span class="mono idx">02</span>
+        <h2>Pengalaman organisasi &amp; operasional</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="mono when">2026</span>
+          <div>
+            <h3>Anggota Badan Urusan Rumah Tangga (Pengadaan)</h3>
+            <p class="meta mono">HIMATRONIKA AI UPI</p>
+            <p>Menyelesaikan pengadaan <b>100 jaket himpunan</b> tepat waktu sesuai target Mei 2026 melalui seleksi spesifikasi material, penjadwalan produksi, dan negosiasi biaya bersama 2 vendor konveksi.</p>
+            <div class="gallery two reveal"><figure><button type="button" class="zoom" data-full="assets/img/jaket-final.jpg" aria-label="Perbesar foto: Jaket himpunan HIMATRONIKA oranye-abu hasil pengadaan"><img src="assets/img/jaket-final.jpg" loading="lazy" alt="Jaket himpunan HIMATRONIKA oranye-abu hasil pengadaan"></button><figcaption class="mono">Jaket himpunan, hasil akhir</figcaption></figure><figure><button type="button" class="zoom" data-full="assets/img/jaket-patch.jpg" aria-label="Perbesar foto: Emblem bordir HIMATRONIKA untuk jaket himpunan"><img src="assets/img/jaket-patch.jpg" loading="lazy" alt="Emblem bordir HIMATRONIKA untuk jaket himpunan"></button><figcaption class="mono">Emblem bordir</figcaption></figure></div>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="mono when">2023 – 2024</span>
+          <div>
+            <h3>E-Commerce Store Operator</h3>
+            <p class="meta mono">Manba Tactical &amp; Bani Tactical Store (Shopee)</p>
+            <p>Memenuhi target operasional rata-rata <b>100 pesanan/hari</b> (50 per toko) secara mandiri dengan rating <b>4,8/5,0</b>, serta menjaga akurasi stok fisik ratusan SKU di kedua toko.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="mono when">2024 – kini</span>
+          <div>
+            <h3>S1 Mekatronika dan Kecerdasan Buatan</h3>
+            <p class="meta mono">Universitas Pendidikan Indonesia — Kampus Purwakarta · IPK 3,30 / 4,00</p>
+            <p>Mata kuliah relevan: Rangkaian Listrik, Sistem Tertanam &amp; IoT, CAD Mekanik, Machine Learning.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="wrap section" id="keahlian">
+      <div class="section-head reveal">
+        <span class="mono idx">03</span>
+        <h2>Keahlian teknis</h2>
+      </div>
+      <div class="skills">
+        <div class="skill reveal">
+          <h3>3D CAD &amp; Mechanical Design</h3>
+          <ul class="tags big"><li>Autodesk Fusion 360</li><li>3D Parametric Modeling</li><li>Component Assembly</li><li>Enclosure Design</li><li>AutoCAD (2D Drafting)</li></ul>
+        </div>
+        <div class="skill reveal">
+          <h3>Embedded Systems, IoT &amp; Automation</h3>
+          <ul class="tags big"><li>C++</li><li>ESP32</li><li>Finite State Machine</li><li>I2C</li><li>PWM</li><li>ADC</li><li>HTTPS/REST API</li><li>NTP</li><li>Firebase RTDB</li><li>Wokwi</li><li>Soldering</li></ul>
+          <p class="mono sub">Sensor &amp; aktuator</p>
+          <ul class="tags big"><li>PT100</li><li>Load Cell</li><li>KY-026</li><li>HC-SR04</li><li>Line Sensor</li><li>L298N</li><li>Servo</li><li>OLED SSD1306</li></ul>
+        </div>
+        <div class="skill reveal">
+          <h3>Programming &amp; Tools</h3>
+          <ul class="tags big"><li>Python</li><li>Scikit-Learn</li><li>Pandas</li><li>NumPy</li><li>HTML / Web Dashboard</li><li>ArduinoJson</li><li>Git / GitHub</li><li>Google Colab</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="kontak">
+      <div class="wrap">
+        <p class="mono kicker light reveal">04 / Kontak</p>
+        <h2 class="reveal">Punya proyek otomasi atau<br>lowongan magang? <em>Mari bicara.</em></h2>
+        <div class="contact-grid reveal">
+          <a class="c-link" href="mailto:anwarhidayatwork@gmail.com"><span class="mono">Email</span>anwarhidayatwork@gmail.com</a>
+          <a class="c-link" href="https://wa.me/6282246947645" target="_blank" rel="noopener"><span class="mono">WhatsApp</span>+62 822-4694-7645</a>
+          <a class="c-link" href="https://linkedin.com/in/anwar-hidayat17" target="_blank" rel="noopener"><span class="mono">LinkedIn</span>in/anwar-hidayat17</a>
+          <a class="c-link" href="https://github.com/anwarhidayat117" target="_blank" rel="noopener"><span class="mono">GitHub</span>anwarhidayat117</a>
+        </div>
+      </div>
+      <footer class="wrap foot mono">
+        <span>© <span id="yr">2026</span> Anwar Hidayat</span>
+        <a href="#top">Kembali ke atas ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <dialog id="lightbox" aria-label="Pratinjau foto"><button type="button" class="lb-close" aria-label="Tutup">×</button><img alt=""><p class="mono"></p></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
